@@ -1,5 +1,7 @@
 # SupportSage
 
+[![CI](https://github.com/sharatchandrasai999-sketch/supportsage/actions/workflows/ci.yml/badge.svg)](https://github.com/sharatchandrasai999-sketch/supportsage/actions/workflows/ci.yml) ![Python](https://img.shields.io/badge/python-3.11%2B-blue) ![License](https://img.shields.io/github/license/sharatchandrasai999-sketch/supportsage)
+
 Rule-based customer support ticket triage from the command line.
 
 **Honest note:** there is no LLM here. Classification, priority, and draft
